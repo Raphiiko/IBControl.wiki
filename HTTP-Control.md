@@ -9,3 +9,5 @@ Otherwise, open your HTTP Control Settings, make sure HTTP Control is enabled, a
 <p align="center">
 <img src="https://user-images.githubusercontent.com/111654848/226114814-64c05249-8ef2-4137-834e-daa1deb78adb.png">
 </p>
+
+It is also available online [here](https://petstore.swagger.io/?url=https://raw.githubusercontent.com/Raphiiko/IBControl/develop/swagger/swagger.yaml)!
