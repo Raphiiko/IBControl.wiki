@@ -21,3 +21,5 @@ It functions the same as `/IBControl/Brightness`, but only accepts a float rangi
 The percentage this maps to, depends on the range set by the user configuration. By default, this is the full range of `20%` - `160%`.
 (Ex. assuming default configuration, sending a float of `0.5` to this address would set the display brightness to 70%. 
 
+![IBControl_tH3AUPhzDd](https://user-images.githubusercontent.com/111654848/226114906-62391db9-7f16-4e83-ad6d-b707d0efdcb2.png)
+
