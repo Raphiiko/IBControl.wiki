@@ -1,0 +1,8 @@
+IBControl allows you to control the display brightness value of your Valve Index over HTTP!
+
+IBControl itself includes API documentation on what endpoints are available.
+
+To find this, open your HTTP Control Settings, and click the `Open Documentation` button.
+![IBControl_OjdJfRSSxr](https://user-images.githubusercontent.com/111654848/226114814-64c05249-8ef2-4137-834e-daa1deb78adb.png)
+
+If you've enabled HTTP Control on the default port, you should be able to open the documentation through this link: [http://127.0.0.1:42070](http://127.0.0.1:42070).
