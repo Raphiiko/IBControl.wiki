@@ -30,7 +30,7 @@ You can do this as follows:
 1. Open your expression menu and choose "Options", then "OSC"
 2. Enable OSC with the toggle
 3. Go back to "Options", then "OSC"
-4. Choose "Reset Avatar" from the same menu.
+4. Choose "Reset Config" from the same menu.
 
 ![VRChat_HM0HElmL05](https://user-images.githubusercontent.com/111654848/201162416-788db928-13fe-44b5-8f12-28a7f28b1f95.gif)
 
